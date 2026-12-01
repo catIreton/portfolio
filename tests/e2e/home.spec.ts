@@ -56,8 +56,11 @@ test.describe("Portfolio home page", () => {
   });
 
   test("Skills section contains Claude and Cursor", async ({ page }) => {
-    await expect(page.getByText("Claude")).toBeVisible();
-    await expect(page.getByText("Cursor")).toBeVisible();
+    const skillsSection = page
+      .locator("section")
+      .filter({ has: page.getByRole("heading", { name: "Skills" }) });
+    await expect(skillsSection.getByText("Claude")).toBeVisible();
+    await expect(skillsSection.getByText("Cursor")).toBeVisible();
   });
 
   test("all images have non-empty alt attributes", async ({ page }) => {

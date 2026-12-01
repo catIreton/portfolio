@@ -7,9 +7,21 @@ import ExperienceCard from "@components/ExperienceCard.astro";
   <div class="mb-6 h-px bg-gradient-to-r from-zinc-600 to-transparent"></div>
 
   <ExperienceCard
+    jobTitle="Software Engineer"
+    company="Finance of America"
+    dates="May 2025 – Present"
+    bullets={[
+      "Build and maintain an Angular/TypeScript front end with reusable components and RxJS",
+      "Modernize legacy Classic ASP/VB surfaces into Angular",
+      "Automate end-to-end testing with Playwright",
+      "Use Claude Code and Cursor daily",
+    ]}
+  />
+
+  <ExperienceCard
     jobTitle="Staff Front End Engineer"
     company="Uplight"
-    dates="Nov 2020 – Jan 2025"
+    dates="Nov 2020 – Mar 2025"
     bullets={[
       "Migrated from monolith application to Single-page application, implementing features and improving UI responsiveness for mobile usage",
       "Developed a shareable design library of Angular components with multiple customizable options",
@@ -29,7 +41,6 @@ import ExperienceCard from "@components/ExperienceCard.astro";
       "Provided support for Win32 applications using C# and C++",
       "Developed queue-based services using IBM MQ and Java",
       "Leveraged Docker containers for services and Gradle builds",
-      "Cerner Hackathon Winner – 2020",
     ]}
   />
 
